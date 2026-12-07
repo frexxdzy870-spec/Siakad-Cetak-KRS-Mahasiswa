@@ -1,0 +1,6 @@
+target/
+dist/
+out/
+*.class
+db.properties
+siakad-data.properties

@@ -1,0 +1,4 @@
+# Salin menjadi db.properties (satu folder dengan SIAKAD.exe) bila pengaturan MySQL berbeda.
+# db.url=jdbc:mysql://localhost:3306/siakad_db?createDatabaseIfNotExist=true&serverTimezone=UTC
+db.user=root
+db.password=
